@@ -1,0 +1,24 @@
+segment,road,num_timesteps,accuracy_before_fl,accuracy_after_fl,improvement,state_label_dominant
+BV Thống Nhất,Lý Thường Kiệt,53,1.0,1.0,0.0,MEDIUM
+Giao Tô Hiến Thành,Cách Mạng Tháng 8,53,0.9038,0.9038,0.0,MEDIUM
+Giữa BV TN và ĐHBK,Lý Thường Kiệt,53,1.0,1.0,0.0,MEDIUM
+Giữa Bà Quẹo và 7 Hiền,Trường Chinh,53,0.9038,0.9038,0.0,MEDIUM
+Giữa THT,Tô Hiến Thành,53,0.7115,0.7115,0.0,LOW
+Giữa Trường Chinh,Trường Chinh,53,0.9038,0.9038,0.0,MEDIUM
+Gần Ngã tư 7 Hiền,Hoàng Văn Thụ,53,0.75,0.75,0.0,MEDIUM
+Lý Thường Kiệt giao Tô Hiến Thành,Lý Thường Kiệt,53,1.0,1.0,0.0,MEDIUM
+Mũi tàu Cộng Hòa - Trường Chinh,Cộng Hòa,53,0.8654,0.8077,-0.0577,LOW
+Ngã tư 7 Hiền,Cách Mạng Tháng 8,53,0.9038,0.9038,0.0,MEDIUM
+THT giao CMT8,Tô Hiến Thành,53,0.6923,0.6923,0.0,MEDIUM
+Trường Chinh giao Cộng Hòa,Trường Chinh,53,0.9038,0.9038,0.0,MEDIUM
+Vòng xoay LCC - chiều đi ra,Hoàng Văn Thụ,53,0.6731,0.6538,-0.0193,MEDIUM
+"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)","Trần Quốc Hoàn, Hoàng Văn Thụ, Cộng Hòa",39,0.7895,0.7895,-0.0,MEDIUM
+Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),"Trần Quốc Hoàn, Hoàng Văn Thụ, Cộng Hòa",39,0.6579,0.6579,-0.0,LOW
+Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),"Trần Quốc Hoàn, Hoàng Văn Thụ, Cộng Hòa",39,0.7632,0.7632,-0.0,LOW
+Vòng xoay Lăng Cha Cả - chiều đi vào,Hoàng Văn Thụ,53,0.5962,0.4808,-0.1154,MEDIUM
+Vòng xoay Lăng Cha Cả- chiều đi ra,Cộng Hòa,53,0.6923,0.7308,0.0385,MEDIUM
+Vòng xoay Lăng Cha Cả- chiều đi vào,Cộng Hòa,53,0.6346,0.3846,-0.25,LOW
+Đoạn THT giao LTK,Tô Hiến Thành,53,0.7115,0.7115,0.0,LOW
+Đoạn giữa Cộng Hòa,Cộng Hòa,53,0.8654,0.8077,-0.0577,LOW
+Đoạn giữa Hoàng Văn Thụ,Hoàng Văn Thụ,53,0.5962,0.4808,-0.1154,MEDIUM
+Đoạn giữa THT,Cách Mạng Tháng 8,53,0.9038,0.9038,0.0,MEDIUM

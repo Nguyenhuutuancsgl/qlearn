@@ -1,0 +1,129 @@
+src_id,dst_id,src_segment,dst_segment,edge_type
+0,1,Giao Tô Hiến Thành,Ngã tư 7 Hiền,same_road
+0,2,Giao Tô Hiến Thành,Đoạn giữa THT,same_road
+0,11,Giao Tô Hiến Thành,BV Thống Nhất,junction
+0,12,Giao Tô Hiến Thành,Giữa BV TN và ĐHBK,junction
+0,13,Giao Tô Hiến Thành,Lý Thường Kiệt giao Tô Hiến Thành,junction
+1,0,Ngã tư 7 Hiền,Giao Tô Hiến Thành,same_road
+1,2,Ngã tư 7 Hiền,Đoạn giữa THT,same_road
+1,11,Ngã tư 7 Hiền,BV Thống Nhất,junction
+1,12,Ngã tư 7 Hiền,Giữa BV TN và ĐHBK,junction
+1,13,Ngã tư 7 Hiền,Lý Thường Kiệt giao Tô Hiến Thành,junction
+2,0,Đoạn giữa THT,Giao Tô Hiến Thành,same_road
+2,1,Đoạn giữa THT,Ngã tư 7 Hiền,same_road
+2,11,Đoạn giữa THT,BV Thống Nhất,junction
+2,12,Đoạn giữa THT,Giữa BV TN và ĐHBK,junction
+2,13,Đoạn giữa THT,Lý Thường Kiệt giao Tô Hiến Thành,junction
+3,4,Mũi tàu Cộng Hòa - Trường Chinh,Vòng xoay Lăng Cha Cả- chiều đi ra,same_road
+3,5,Mũi tàu Cộng Hòa - Trường Chinh,Vòng xoay Lăng Cha Cả- chiều đi vào,same_road
+3,6,Mũi tàu Cộng Hòa - Trường Chinh,Đoạn giữa Cộng Hòa,same_road
+3,21,Mũi tàu Cộng Hòa - Trường Chinh,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),junction
+4,3,Vòng xoay Lăng Cha Cả- chiều đi ra,Mũi tàu Cộng Hòa - Trường Chinh,same_road
+4,5,Vòng xoay Lăng Cha Cả- chiều đi ra,Vòng xoay Lăng Cha Cả- chiều đi vào,same_road
+4,6,Vòng xoay Lăng Cha Cả- chiều đi ra,Đoạn giữa Cộng Hòa,same_road
+4,11,Vòng xoay Lăng Cha Cả- chiều đi ra,BV Thống Nhất,junction
+4,12,Vòng xoay Lăng Cha Cả- chiều đi ra,Giữa BV TN và ĐHBK,junction
+4,13,Vòng xoay Lăng Cha Cả- chiều đi ra,Lý Thường Kiệt giao Tô Hiến Thành,junction
+5,3,Vòng xoay Lăng Cha Cả- chiều đi vào,Mũi tàu Cộng Hòa - Trường Chinh,same_road
+5,4,Vòng xoay Lăng Cha Cả- chiều đi vào,Vòng xoay Lăng Cha Cả- chiều đi ra,same_road
+5,6,Vòng xoay Lăng Cha Cả- chiều đi vào,Đoạn giữa Cộng Hòa,same_road
+5,8,Vòng xoay Lăng Cha Cả- chiều đi vào,Vòng xoay LCC - chiều đi ra,junction
+5,9,Vòng xoay Lăng Cha Cả- chiều đi vào,Vòng xoay Lăng Cha Cả - chiều đi vào,junction
+5,10,Vòng xoay Lăng Cha Cả- chiều đi vào,Đoạn giữa Hoàng Văn Thụ,junction
+5,20,Vòng xoay Lăng Cha Cả- chiều đi vào,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",junction
+5,22,Vòng xoay Lăng Cha Cả- chiều đi vào,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),junction
+6,3,Đoạn giữa Cộng Hòa,Mũi tàu Cộng Hòa - Trường Chinh,same_road
+6,4,Đoạn giữa Cộng Hòa,Vòng xoay Lăng Cha Cả- chiều đi ra,same_road
+6,5,Đoạn giữa Cộng Hòa,Vòng xoay Lăng Cha Cả- chiều đi vào,same_road
+6,21,Đoạn giữa Cộng Hòa,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),junction
+7,0,Gần Ngã tư 7 Hiền,Giao Tô Hiến Thành,junction
+7,1,Gần Ngã tư 7 Hiền,Ngã tư 7 Hiền,junction
+7,2,Gần Ngã tư 7 Hiền,Đoạn giữa THT,junction
+7,8,Gần Ngã tư 7 Hiền,Vòng xoay LCC - chiều đi ra,same_road
+7,9,Gần Ngã tư 7 Hiền,Vòng xoay Lăng Cha Cả - chiều đi vào,same_road
+7,10,Gần Ngã tư 7 Hiền,Đoạn giữa Hoàng Văn Thụ,same_road
+7,14,Gần Ngã tư 7 Hiền,Giữa Bà Quẹo và 7 Hiền,junction
+7,15,Gần Ngã tư 7 Hiền,Giữa Trường Chinh,junction
+7,16,Gần Ngã tư 7 Hiền,Trường Chinh giao Cộng Hòa,junction
+8,3,Vòng xoay LCC - chiều đi ra,Mũi tàu Cộng Hòa - Trường Chinh,junction
+8,4,Vòng xoay LCC - chiều đi ra,Vòng xoay Lăng Cha Cả- chiều đi ra,junction
+8,6,Vòng xoay LCC - chiều đi ra,Đoạn giữa Cộng Hòa,junction
+8,7,Vòng xoay LCC - chiều đi ra,Gần Ngã tư 7 Hiền,same_road
+8,9,Vòng xoay LCC - chiều đi ra,Vòng xoay Lăng Cha Cả - chiều đi vào,same_road
+8,10,Vòng xoay LCC - chiều đi ra,Đoạn giữa Hoàng Văn Thụ,same_road
+8,20,Vòng xoay LCC - chiều đi ra,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",junction
+8,22,Vòng xoay LCC - chiều đi ra,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),junction
+9,3,Vòng xoay Lăng Cha Cả - chiều đi vào,Mũi tàu Cộng Hòa - Trường Chinh,junction
+9,4,Vòng xoay Lăng Cha Cả - chiều đi vào,Vòng xoay Lăng Cha Cả- chiều đi ra,junction
+9,6,Vòng xoay Lăng Cha Cả - chiều đi vào,Đoạn giữa Cộng Hòa,junction
+9,7,Vòng xoay Lăng Cha Cả - chiều đi vào,Gần Ngã tư 7 Hiền,same_road
+9,8,Vòng xoay Lăng Cha Cả - chiều đi vào,Vòng xoay LCC - chiều đi ra,same_road
+9,10,Vòng xoay Lăng Cha Cả - chiều đi vào,Đoạn giữa Hoàng Văn Thụ,same_road
+9,20,Vòng xoay Lăng Cha Cả - chiều đi vào,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",junction
+9,22,Vòng xoay Lăng Cha Cả - chiều đi vào,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),junction
+10,3,Đoạn giữa Hoàng Văn Thụ,Mũi tàu Cộng Hòa - Trường Chinh,junction
+10,4,Đoạn giữa Hoàng Văn Thụ,Vòng xoay Lăng Cha Cả- chiều đi ra,junction
+10,6,Đoạn giữa Hoàng Văn Thụ,Đoạn giữa Cộng Hòa,junction
+10,7,Đoạn giữa Hoàng Văn Thụ,Gần Ngã tư 7 Hiền,same_road
+10,8,Đoạn giữa Hoàng Văn Thụ,Vòng xoay LCC - chiều đi ra,same_road
+10,9,Đoạn giữa Hoàng Văn Thụ,Vòng xoay Lăng Cha Cả - chiều đi vào,same_road
+10,20,Đoạn giữa Hoàng Văn Thụ,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",junction
+10,22,Đoạn giữa Hoàng Văn Thụ,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),junction
+11,7,BV Thống Nhất,Gần Ngã tư 7 Hiền,junction
+11,12,BV Thống Nhất,Giữa BV TN và ĐHBK,same_road
+11,13,BV Thống Nhất,Lý Thường Kiệt giao Tô Hiến Thành,same_road
+11,17,BV Thống Nhất,Giữa THT,junction
+11,19,BV Thống Nhất,Đoạn THT giao LTK,junction
+12,7,Giữa BV TN và ĐHBK,Gần Ngã tư 7 Hiền,junction
+12,11,Giữa BV TN và ĐHBK,BV Thống Nhất,same_road
+12,13,Giữa BV TN và ĐHBK,Lý Thường Kiệt giao Tô Hiến Thành,same_road
+12,17,Giữa BV TN và ĐHBK,Giữa THT,junction
+12,19,Giữa BV TN và ĐHBK,Đoạn THT giao LTK,junction
+13,7,Lý Thường Kiệt giao Tô Hiến Thành,Gần Ngã tư 7 Hiền,junction
+13,11,Lý Thường Kiệt giao Tô Hiến Thành,BV Thống Nhất,same_road
+13,12,Lý Thường Kiệt giao Tô Hiến Thành,Giữa BV TN và ĐHBK,same_road
+13,17,Lý Thường Kiệt giao Tô Hiến Thành,Giữa THT,junction
+13,19,Lý Thường Kiệt giao Tô Hiến Thành,Đoạn THT giao LTK,junction
+14,11,Giữa Bà Quẹo và 7 Hiền,BV Thống Nhất,junction
+14,12,Giữa Bà Quẹo và 7 Hiền,Giữa BV TN và ĐHBK,junction
+14,13,Giữa Bà Quẹo và 7 Hiền,Lý Thường Kiệt giao Tô Hiến Thành,junction
+14,15,Giữa Bà Quẹo và 7 Hiền,Giữa Trường Chinh,same_road
+14,16,Giữa Bà Quẹo và 7 Hiền,Trường Chinh giao Cộng Hòa,same_road
+15,11,Giữa Trường Chinh,BV Thống Nhất,junction
+15,12,Giữa Trường Chinh,Giữa BV TN và ĐHBK,junction
+15,13,Giữa Trường Chinh,Lý Thường Kiệt giao Tô Hiến Thành,junction
+15,14,Giữa Trường Chinh,Giữa Bà Quẹo và 7 Hiền,same_road
+15,16,Giữa Trường Chinh,Trường Chinh giao Cộng Hòa,same_road
+16,11,Trường Chinh giao Cộng Hòa,BV Thống Nhất,junction
+16,12,Trường Chinh giao Cộng Hòa,Giữa BV TN và ĐHBK,junction
+16,13,Trường Chinh giao Cộng Hòa,Lý Thường Kiệt giao Tô Hiến Thành,junction
+16,14,Trường Chinh giao Cộng Hòa,Giữa Bà Quẹo và 7 Hiền,same_road
+16,15,Trường Chinh giao Cộng Hòa,Giữa Trường Chinh,same_road
+17,18,Giữa THT,THT giao CMT8,same_road
+17,19,Giữa THT,Đoạn THT giao LTK,same_road
+18,7,THT giao CMT8,Gần Ngã tư 7 Hiền,junction
+18,17,THT giao CMT8,Giữa THT,same_road
+18,19,THT giao CMT8,Đoạn THT giao LTK,same_road
+19,17,Đoạn THT giao LTK,Giữa THT,same_road
+19,18,Đoạn THT giao LTK,THT giao CMT8,same_road
+20,11,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",BV Thống Nhất,junction
+20,12,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",Giữa BV TN và ĐHBK,junction
+20,13,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",Lý Thường Kiệt giao Tô Hiến Thành,junction
+20,21,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),same_road
+20,22,"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),same_road
+21,3,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Mũi tàu Cộng Hòa - Trường Chinh,junction
+21,4,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Vòng xoay Lăng Cha Cả- chiều đi ra,junction
+21,6,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Đoạn giữa Cộng Hòa,junction
+21,8,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Vòng xoay LCC - chiều đi ra,junction
+21,9,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Vòng xoay Lăng Cha Cả - chiều đi vào,junction
+21,10,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Đoạn giữa Hoàng Văn Thụ,junction
+21,20,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",same_road
+21,22,Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),same_road
+22,3,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Mũi tàu Cộng Hòa - Trường Chinh,junction
+22,4,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Vòng xoay Lăng Cha Cả- chiều đi ra,junction
+22,6,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Đoạn giữa Cộng Hòa,junction
+22,8,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Vòng xoay LCC - chiều đi ra,junction
+22,9,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Vòng xoay Lăng Cha Cả - chiều đi vào,junction
+22,10,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Đoạn giữa Hoàng Văn Thụ,junction
+22,20,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),"Vòng xoay Lăng Cha Cả - Cộng Hòa (chiều rẽ vào, dưới cầu vượt)",same_road
+22,21,Vòng xoay Lăng Cha Cả - TQH (chiều đi vào),Vòng xoay Lăng Cha Cả - HVT (chiều đi ra),same_road
